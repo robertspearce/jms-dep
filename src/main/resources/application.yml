@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: jms-demp
+  flyway:
+    baseline-on-migrate: true
+  cloud:
+    aws:
+      region: eu-west-1
+
